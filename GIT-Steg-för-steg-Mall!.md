@@ -1,8 +1,8 @@
 Små komponenter lägger vi i mappen Components, Enskilda sidor lägger vi i mappen views.
 
 **_VID UPPSTART_**
-1. skapa en mapp i utforskaren     | Git vill ha en plats för projektet 
-2. öppna bash i mapp               | Högerklicka -> öppna Git Bash här
+1. skapa en mapp i utforskaren&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Git vill ha en plats för projektet 
+2. öppna bash i mapp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Högerklicka -> öppna Git Bash här
 3. $ git init                      | Starta upp Git
 4. $ git clone githublänk          | Klona ner projektet från github   https://github.com/(användarnamn)/(reponamn)/
 5. $ cd mappnamn                   | Kolla så att din terminal är i projektmappen
