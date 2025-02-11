@@ -1,6 +1,6 @@
 Små komponenter lägger vi i mappen Components, Enskilda sidor lägger vi i mappen views.
 
-**VID UPPSTART**
+**_VID UPPSTART_**
 1. skapa en mapp i utforskaren     | Git vill ha en plats för projektet 
 2. öppna bash i mapp               | Högerklicka -> öppna Git Bash här
 3. $ git init                      | Starta upp Git
@@ -11,13 +11,13 @@ Små komponenter lägger vi i mappen Components, Enskilda sidor lägger vi i map
 8. $ npm run dev                   | Starta upp Vite-servern.
 
 
-**VID ÅTERSTART**
+**_VID ÅTERSTART_**
 1. $ git pull       | för att få ner de senaste versionerna. 
 2. $ npm install    | för att installera senaste paketen. 
 3. $ npm run dev    | för att starta upp servern för hemsidan.
 
 
-**VID PUSH OCH COMMIT**
+**_VID PUSH OCH COMMIT_**
 1. $ git add .                                  | Lägg till alla nya filer till commit
 2. $ git commit -m  "meddelande om ändringar"   | Commit för bekräfta -a för add -m för meddelande 
 3. $ git push                                   | Push skickar upp de nya ändringarna till GitHub. 
