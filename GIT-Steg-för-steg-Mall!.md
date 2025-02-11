@@ -1,13 +1,27 @@
+Små komponenter lägger vi i mappen Components, Enskilda sidor lägger vi i mappen views.
+
+**VID UPPSTART**
+1. skapa en mapp i utforskaren     | Git vill ha en plats för projektet 
+2. öppna bash i mapp               | Högerklicka -> öppna Git Bash här
+3. $ git init                      | Starta upp Git
+4. $ git clone githublänk          | Klona ner projektet från github   https://github.com/(användarnamn)/(reponamn)/
+5. $ cd mappnamn                   | Kolla så att din terminal är i projektmappen
+6. $ git pull                      | Hämta ner allt
+7. $ npm install                   | Installera packet som behövs för projektet. 
+8. $ npm run dev                   | Starta upp Vite-servern.
 
 
-1. skapa en mapp i utforskaren
-2. öppna bash i mapp 
-3. $ git init
-4. $ git clone githublänk
-5. $ git pull
-6. $ npm install   
-7. $ npm run dev
+**VID ÅTERSTART**
+1. $ git pull       | för att få ner de senaste versionerna. 
+2. $ npm install    | för att installera senaste paketen. 
+3. $ npm run dev    | för att starta upp servern för hemsidan.
 
 
+**VID PUSH OCH COMMIT**
+1. $ git add .                                  | Lägg till alla nya filer till commit
+2. $ git commit -m  "meddelande om ändringar"   | Commit för bekräfta -a för add -m för meddelande 
+3. $ git push                                   | Push skickar upp de nya ändringarna till GitHub. 
 
-När man skapar nya filer så måste man använda $ git add filnamn.html , inte bara git commit -a -m "test text" 
+När man har skapat nya filer så måste man använda ( $ git add . ) innan sin commit
+
+
