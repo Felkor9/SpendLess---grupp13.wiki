@@ -3,7 +3,7 @@ Små komponenter lägger vi i mappen Components, Enskilda sidor lägger vi i map
 **_VID UPPSTART_**
 1. skapa en mapp i utforskaren&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Git vill ha en plats för projektet 
 2. öppna bash i mapp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Högerklicka -> öppna Git Bash här
-3. $ git init&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Starta upp Git, skall du klona ett repo hoppa direkt till steg 4
+3. $ git init&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Starta upp Git, skall du klona ett repo stunta i detta och hoppa direkt till steg 4
 4. $ git clone githublänk&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Klona ner projektet från github   https://github.com/(användarnamn)/(reponamn)/
 5. $ cd mappnamn &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Kolla så att din terminal är i projektmappen
 6. $ git pull&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Hämta ner allt
