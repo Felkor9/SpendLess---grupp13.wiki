@@ -12,15 +12,15 @@ Små komponenter lägger vi i mappen Components, Enskilda sidor lägger vi i map
 
 
 **_VID ÅTERSTART_**
-1. $ git pull       | för att få ner de senaste versionerna. 
-2. $ npm install    | för att installera senaste paketen. 
-3. $ npm run dev    | för att starta upp servern för hemsidan.
+1. $ git pull &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| för att få ner de senaste versionerna. 
+2. $ npm install &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| för att installera senaste paketen. 
+3. $ npm run dev &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| för att starta upp servern för hemsidan.
 
 
 **_VID PUSH OCH COMMIT_**
-1. $ git add .                                  | Lägg till alla nya filer till commit
-2. $ git commit -m  "meddelande om ändringar"   | Commit för bekräfta -a för add -m för meddelande 
-3. $ git push                                   | Push skickar upp de nya ändringarna till GitHub. 
+1. $ git add .   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Lägg till alla nya filer till commit
+2. $ git commit -m  "meddelande om ändringar" &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Commit för bekräfta -a för add -m för meddelande 
+3. $ git push &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Push skickar upp de nya ändringarna till GitHub. 
 
 När man har skapat nya filer så måste man använda ( $ git add . ) innan sin commit
 
