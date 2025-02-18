@@ -5,7 +5,10 @@
 
 
 # Hur man ska göra med push:
-
+Endast den som har liveservern igång kan pusha ändringar.
 
 
 # Hur man ska göra med pull:
+Öppna terminalen
+Stäng av localhost
+ $ git pull 
